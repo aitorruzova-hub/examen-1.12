@@ -72,7 +72,7 @@ Antes de ejecutar los scripts se debe cumplir lo siguiente:
 
 4. **Conectividad entre las máquinas**: el balanceador debe alcanzar a los frontends por el puerto 80; los frontends, al servidor NFS por el 2049 y al backend por el 3306.
 
-5. Una rama de Moodle que utilice el directorio `public/` (**Moodle 5.1 o superior**), ya que el VirtualHost apunta a `${MOODLE_DIR}/public`.
+5. Una rama de Moodle que utilice el directorio `public/` (**Moodle 5.3 o superior**), ya que el VirtualHost apunta a `${MOODLE_DIR}/public`.
 
 6. El repositorio clonado en **todas las máquinas**.
 
@@ -148,7 +148,7 @@ Variables que utilizan los scripts:
 | `LETS_ENCRYPT_EMAIL`                                               | Correo de contacto para Let's Encrypt y `ServerAdmin` de Apache.                 |
 | `MOODLE_DIR`                                                       | Ruta del código de Moodle, igual en frontends y NFS (ej. `/var/www/moodle`).     |
 | `MOODLE_DATA`                                                      | Ruta de `moodledata`, fuera del DocumentRoot (ej. `/var/www/moodledata`).        |
-| `MOODLE_BRANCH`                                                    | Rama de Moodle a clonar (5.1 o superior).                                        |
+| `MOODLE_BRANCH`                                                    | Rama de Moodle a clonar (5.3 o superior).                                        |
 | `MOODLE_DB_HOST`                                                   | **IP privada del backend**. La usan los frontends para conectarse a MySQL.       |
 | `MOODLE_DB_NAME`, `MOODLE_DB_USER`, `MOODLE_DB_PASSWORD`           | Credenciales de la base de datos de Moodle.                                      |
 | `IP_CLIENTE_MYSQL`                                                 | Origen permitido para el usuario de MySQL. Debe **cubrir las IPs de ambos frontends** (ej. `10.0.1.%`). |
