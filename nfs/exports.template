@@ -1,0 +1,2 @@
+${MOODLE_DIR} ${FRONTED_NETWORK}(rw,sync,no_root_squash,no_subtree_check)
+${MOODLE_DATA} ${FRONTED_NETWORK}(rw,sync,no_root_squash,no_subtree_check)
